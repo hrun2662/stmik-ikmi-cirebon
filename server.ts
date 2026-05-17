@@ -47,22 +47,6 @@ async function startServer() {
     }
   });
 
-  app.post("/api/register", async (req, res) => {
-    try {
-      console.log("Pendaftaran diterima:", req.body);
-      // Simulasikan delay pengiriman agar tampak realistik (opsional)
-      await new Promise(resolve => setTimeout(resolve, 800));
-      
-      res.json({ 
-        status: "success", 
-        message: "Pendaftaran berhasil terkirim. Data sudah tersimpan di sistem kami." 
-      });
-    } catch (error) {
-      console.error("Registration API error:", error);
-      res.status(500).json({ status: "error", message: "Sistem pendaftaran sedang sibuk, silakan coba beberapa saat lagi." });
-    }
-  });
-
   // Vite middleware for development
   if (process.env.NODE_ENV !== "production") {
     const vite = await createViteServer({
