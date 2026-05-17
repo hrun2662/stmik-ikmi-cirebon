@@ -1,0 +1,8 @@
+{
+  "name": "PMB STMIK IKMI",
+  "description": "Sistem Penerimaan Mahasiswa Baru (PMB) STMIK IKMI Cirebon yang modern, cerdas, dan responsif. Dilengkapi dengan AI Counselor untuk membantu pemilihan program studi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
